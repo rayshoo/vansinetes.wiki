@@ -4,9 +4,9 @@
 
 ## 사용 방법
 
-<span>1.</span> [.env](.env) 파일을 구성한다.
+<span>1.</span> [.env](https://github.com/rayshoo/vansinetes/blob/master/.env) 파일을 구성한다.
 
-<span>2.</span> [Vagrantfile](Vagrantfile)이 위치한 경로에서 하단의 명령어를 bash 쉘에 입력한다.
+<span>2.</span> [Vagrantfile](https://github.com/rayshoo/vansinetes/blob/master/Vagrantfile)이 위치한 경로에서 하단의 명령어를 bash 쉘에 입력한다.
 
 ```sh
 $ vagrant plugin install vagrant-env && \
