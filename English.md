@@ -4,9 +4,9 @@
 
 ## How to Use
 
-<span>1.</span> Configure the [.env](.env) file.
+<span>1.</span> Configure the [.env](https://github.com/rayshoo/vansinetes/blob/master/.env) file.
 
-<span>2.</span> Type the following command into the bash shell in the path where the [Vagrantfile](Vagrantfile) is located.
+<span>2.</span> Type the following command into the bash shell in the path where the [Vagrantfile](https://github.com/rayshoo/vansinetes/blob/master/Vagrantfile) is located.
 
 ```sh
 $ vagrant plugin install vagrant-env && \
