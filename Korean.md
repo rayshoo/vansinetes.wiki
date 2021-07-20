@@ -5,6 +5,9 @@
 ## 사용 방법
 
 <span>1.</span> [.env](https://github.com/rayshoo/vansinetes/blob/master/.env) 파일을 구성한다.
+```sh
+MIRROR_CHANGE=yes # 한국 사용자 한정으로 centos 이미지를 사용할 경우, MIRROR_CHANGE를 yes로 바꾸는 것을 적극 권장한다.
+```
 
 <span>2.</span> [Vagrantfile](https://github.com/rayshoo/vansinetes/blob/master/Vagrantfile)이 위치한 경로에서 하단의 명령어를 bash 쉘에 입력한다.
 
