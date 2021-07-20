@@ -12,7 +12,7 @@
 $ vagrant plugin install vagrant-env && \
 provision=false vagrant up && \
 vagrant snapshot save up && \
-root_pass=<password> vagrant provision --color && \
+root_pass=vagrant vagrant provision --color && \
 vagrant snapshot save kube
 
 $ vagrant ssh $(vagrant status | tail -5 | sed -n '1p' | awk '{ print $1}')
