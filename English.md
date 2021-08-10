@@ -4,7 +4,7 @@
 
 ## How to Use
 
-<span>1.</span> Configure the [.env](https://github.com/rayshoo/vansinetes/blob/master/.env) file.
+<span>1.</span> Configure the [.env](https://github.com/rayshoo/vansinetes/blob/master/.env), [templates/cluster.erb](https://github.com/rayshoo/vansinetes/blob/master/templates/cluster.erb) files. (The basic settings are already done)
 
 <span>2.</span> Type the following command into the bash shell in the path where the [Vagrantfile](https://github.com/rayshoo/vansinetes/blob/master/Vagrantfile) is located.
 
