@@ -4,8 +4,9 @@
 
 ## 사용 방법
 
-<span>1.</span> [.env](https://github.com/rayshoo/vansinetes/blob/master/.env) 파일을 구성한다.
+<span>1.</span> [.env](https://github.com/rayshoo/vansinetes/blob/master/.env), [templates/cluster.erb](https://github.com/rayshoo/vansinetes/blob/master/templates/cluster.erb) 파일들을 구성한다. (기본적인 세팅은 이미 되어있다.)
 ```sh
+# .env
 MIRROR_CHANGE=yes # 한국 사용자 한정으로 centos 이미지를 사용할 경우, MIRROR_CHANGE를 활성화하는 것을 적극 권장한다.
 ```
 
