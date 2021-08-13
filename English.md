@@ -8,7 +8,7 @@
 ```
 # .env
 MIRROR_CHANGE=yes
-# There was a case where an error occurred due to a repo problem in the centos8 image.
+# There was a case where an error occurred due to a repo problem in the generic/centos8 image.
 # In this case, change this option to yes and refer to the repo files in the files/mirror path and create them.
 ```
 
