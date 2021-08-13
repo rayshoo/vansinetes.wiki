@@ -5,6 +5,12 @@
 ## How to Use
 
 <span>1.</span> Configure the [.env](https://github.com/rayshoo/vansinetes/blob/master/.env), [templates/cluster.erb](https://github.com/rayshoo/vansinetes/blob/master/templates/cluster.erb) files. (The basic settings are already done)
+```
+# .env
+MIRROR_CHANGE=yes
+# There was a case where an error occurred due to a repo problem in the centos8 image.
+# In this case, change this option to yes and refer to the repo files in the files/mirror path and create them.
+```
 
 <span>2.</span> Type the following command into the bash shell in the path where the [Vagrantfile](https://github.com/rayshoo/vansinetes/blob/master/Vagrantfile) is located.
 
