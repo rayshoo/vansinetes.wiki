@@ -9,7 +9,7 @@
 # .env
 MIRROR_CHANGE=yes # 한국 사용자들은 centos 이미지를 사용할 경우, MIRROR_CHANGE를 활성화하는 것을 적극 권장한다.
 ```
-<span>2.</span> 몇 가지 툴들은 프로비저닝 속도 단축을 위해 주석 처리되어있다. ansible/site.yaml에서 필요한 부분을 주석 제거한다.
+<span>2.</span> 몇 가지 툴들은 프로비저닝 속도 단축을 위해 주석 처리되어있다. [ansible/site.yaml](https://github.com/rayshoo/vansinetes/blob/master/ansible/site.yaml)에서 필요한 부분을 주석 제거한다.
 
 ```sh
 - name: utils, components install
