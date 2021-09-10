@@ -11,8 +11,20 @@ MIRROR_CHANGE=yes
 # There was a case where an error occurred due to a repo problem in the generic/centos8 image.
 # In this case, change this option to yes and refer to the repo files in the files/mirror path and create them.
 ```
+<span>2.</span> Some tools are commented out to speed up provisioning. Uncomment the necessary parts in [ansible/site.yaml](https://github.com/rayshoo/vansinetes/blob/master/ansible/site.yaml).
 
-<span>2.</span> Type the following command into the bash shell in the path where the [Vagrantfile](https://github.com/rayshoo/vansinetes/blob/master/Vagrantfile) is located.
+```sh
+- name: utils, components install
+  hosts: cluster
+  roles:
+  # - role: utils/k9s
+  # - role: utils/stern
+  # - role: utils/dashboard
+  # - role: utils/builder
+  # - role: utils/skopeo
+  # - role: utils/compose
+```
+<span>3.</span> Type the following command into the bash shell in the path where the [Vagrantfile](https://github.com/rayshoo/vansinetes/blob/master/Vagrantfile) is located.
 
 ```sh
 $ vagrant plugin install vagrant-env && \
